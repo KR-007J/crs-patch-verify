@@ -1,0 +1,24 @@
+name: crs-patch-verify
+type:
+  - bug-fixing-ensemble
+version: 0.1.0
+oss_crs_version: ">=0.1.0"
+crs_run_phase:
+  - name: verifier
+    dockerfile: ./Dockerfile
+    additional_env: []
+required_inputs:
+  - pov
+  - patch
+supported_target:
+  mode:
+    - full
+    - delta
+  language:
+    - c
+    - cpp
+  sanitizer:
+    - address
+    - undefined
+  architecture:
+    - x86_64

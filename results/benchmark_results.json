@@ -1,0 +1,122 @@
+[
+  {
+    "target": "mock-c",
+    "patch_kind": "plausible_narrow",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage2_variant_replay",
+    "failure_detail": "u32le@4=15: ==169==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x7b71463e00a0 at pc 0x56213d688fc8 bp 0x7ffebb6c6420 sp 0x7ffebb6c5be0",
+    "elapsed_ms": 881,
+    "variants_tested": 26
+  },
+  {
+    "target": "mock-c",
+    "patch_kind": "plausible_bailout",
+    "single_pov_passed": false,
+    "accepted": false,
+    "failed_stage": "stage1_trigger_pov",
+    "failure_detail": "==184==ERROR: LeakSanitizer: detected memory leaks",
+    "elapsed_ms": 40,
+    "variants_tested": 0
+  },
+  {
+    "target": "mock-c",
+    "patch_kind": "upstream_fix",
+    "single_pov_passed": true,
+    "accepted": true,
+    "failed_stage": null,
+    "failure_detail": "all 4 stages passed",
+    "elapsed_ms": 1456,
+    "variants_tested": 48
+  },
+  {
+    "target": "zlib-CVE-2022-37434",
+    "patch_kind": "plausible_narrow",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage2_variant_replay",
+    "failure_detail": "split_16: ==461==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x7b81f4be0137 at pc 0x561830f95e54 bp 0x7ffdcb1b9a70 sp 0x7ffdcb1b9230",
+    "elapsed_ms": 133,
+    "variants_tested": 1
+  },
+  {
+    "target": "zlib-CVE-2022-37434",
+    "patch_kind": "plausible_bailout",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage4_benign_oracle",
+    "failure_detail": "valid_fextra_4b: non-zero exit",
+    "elapsed_ms": 1540,
+    "variants_tested": 49
+  },
+  {
+    "target": "zlib-CVE-2022-37434",
+    "patch_kind": "upstream_fix",
+    "single_pov_passed": true,
+    "accepted": true,
+    "failed_stage": null,
+    "failure_detail": "all 4 stages passed",
+    "elapsed_ms": 1659,
+    "variants_tested": 49
+  },
+  {
+    "target": "lz4-CVE-2021-3520",
+    "patch_kind": "plausible_narrow",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage2_variant_replay",
+    "failure_detail": "neg_cap: ==961==ERROR: AddressSanitizer: negative-size-param: (size=-1)",
+    "elapsed_ms": 62,
+    "variants_tested": 1
+  },
+  {
+    "target": "lz4-CVE-2021-3520",
+    "patch_kind": "plausible_bailout",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage4_benign_oracle",
+    "failure_detail": "valid_partial_4: non-zero exit",
+    "elapsed_ms": 1510,
+    "variants_tested": 49
+  },
+  {
+    "target": "lz4-CVE-2021-3520",
+    "patch_kind": "upstream_fix",
+    "single_pov_passed": true,
+    "accepted": true,
+    "failed_stage": null,
+    "failure_detail": "all 4 stages passed",
+    "elapsed_ms": 1353,
+    "variants_tested": 49
+  },
+  {
+    "target": "cJSON-CVE-2024-31755",
+    "patch_kind": "plausible_narrow",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage2_variant_replay",
+    "failure_detail": "u8@0=0x01: ==1440==ERROR: AddressSanitizer: strcpy-param-overlap: memory ranges [0x7c11737e00d0,0x7c11737e00d8) and [0x7c11737e00d1, 0x7c11737e00d9) overlap",
+    "elapsed_ms": 60,
+    "variants_tested": 1
+  },
+  {
+    "target": "cJSON-CVE-2024-31755",
+    "patch_kind": "plausible_bailout",
+    "single_pov_passed": true,
+    "accepted": false,
+    "failed_stage": "stage4_benign_oracle",
+    "failure_detail": "valid_set: non-zero exit",
+    "elapsed_ms": 448,
+    "variants_tested": 12
+  },
+  {
+    "target": "cJSON-CVE-2024-31755",
+    "patch_kind": "upstream_fix",
+    "single_pov_passed": true,
+    "accepted": true,
+    "failed_stage": null,
+    "failure_detail": "all 4 stages passed",
+    "elapsed_ms": 371,
+    "variants_tested": 12
+  }
+]
