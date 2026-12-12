@@ -25,3 +25,10 @@ See [RESULTS.md](RESULTS.md) and [results/benchmark_results.json](results/benchm
 PYTHONPATH=. python3 benchmarks/run_experiment.py
 pytest -v
 ```
+
+## Container Verification (`oss-crs` Compatible)
+
+```bash
+docker build -t crs-patch-verify .
+docker run --rm crs-patch-verify --self-test
+```
